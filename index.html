@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title">Finance Journal — Track your money, 100% offline</title>
+  <meta name="description" data-i18n-content="meta.description" content="Finance Journal is an Android finance app that works entirely on your device: income, expenses, budgets, plans, and PDF reports. No internet, no login, no ads." />
+  <meta name="theme-color" content="#171721" />
+  <meta property="og:title" data-i18n-content="meta.ogTitle" content="Finance Journal — All your money. One journal. No account." />
+  <meta property="og:description" data-i18n-content="meta.ogDesc" content="An Android finance app that is 100% offline. Download the free APK, version 1.2." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/logo-launcher.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/inter_variable.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#konten" data-i18n="skip">Skip to content</a>
+
+  <header class="site-nav" id="atas">
+    <div class="container nav-inner">
+      <a class="brand" href="#atas" aria-label="Finance Journal — home" data-i18n-aria="nav.home">
+        <img src="assets/logo-launcher.svg" alt="" width="36" height="36" />
+        <span data-i18n="nav.brand">Finance Journal</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation" data-i18n-aria="nav.aria">
+        <a href="#fitur" data-i18n="nav.features">Features</a>
+        <a href="#tampilan" data-i18n="nav.showcase">Showcase</a>
+        <a href="#privasi" data-i18n="nav.privacy">Privacy</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-aria="nav.langAria">
+        <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="id" aria-pressed="false" lang="id">ID</button>
+      </div>
+
+      <a class="btn btn-download btn-sm" href="assets/downloads/finance-journal-1.2.apk" download>
+        <svg class="ico-android" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .55.45 1 1 1h1v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h2v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8C2.67 8 2 8.67 2 9.5v7c0 .83.67 1.5 1.5 1.5S5 17.33 5 16.5v-7C5 8.67 4.33 8 3.5 8zm17 0c-.83 0-1.5.67-1.5 1.5v7c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-7c0-.83-.67-1.5-1.5-1.5zm-4.97-5.84l1.3-1.3c.2-.2.2-.51 0-.71-.2-.2-.51-.2-.71 0l-1.48 1.48A5.84 5.84 0 0 0 12 1c-.96 0-1.86.23-2.66.63L7.85.15c-.2-.2-.51-.2-.71 0-.2.2-.2.51 0 .71l1.31 1.31A5.983 5.983 0 0 0 6 7h12c0-2.21-1.2-4.13-2.97-5.16zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg>
+        <span data-i18n="download.short">Download APK</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="konten">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Android finance app · 100% offline</span></p>
+          <h1 data-i18n-html="hero.title">All your money.<br />One journal.<br /><span class="soft">No account.</span></h1>
+          <p class="lead" data-i18n="hero.lead">Finance Journal records income, expenses, budgets, and plans in one app that runs entirely on your phone — no internet, no login, no ads.</p>
+          <div class="hero-actions">
+            <a class="btn btn-download btn-lg" href="assets/downloads/finance-journal-1.2.apk" download>
+              <svg class="ico-android" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .55.45 1 1 1h1v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h2v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8C2.67 8 2 8.67 2 9.5v7c0 .83.67 1.5 1.5 1.5S5 17.33 5 16.5v-7C5 8.67 4.33 8 3.5 8zm17 0c-.83 0-1.5.67-1.5 1.5v7c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-7c0-.83-.67-1.5-1.5-1.5zm-4.97-5.84l1.3-1.3c.2-.2.2-.51 0-.71-.2-.2-.51-.2-.71 0l-1.48 1.48A5.84 5.84 0 0 0 12 1c-.96 0-1.86.23-2.66.63L7.85.15c-.2-.2-.51-.2-.71 0-.2.2-.2.51 0 .71l1.31 1.31A5.983 5.983 0 0 0 6 7h12c0-2.21-1.2-4.13-2.97-5.16zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg>
+              <span data-i18n="download.hero">Download APK</span>
+              <span class="btn-note" data-i18n="download.free">free</span>
+            </a>
+            <a class="btn btn-secondary btn-lg" href="#tampilan" data-i18n="hero.screens">See the screens</a>
+          </div>
+          <ul class="hero-meta" aria-label="Release information" data-i18n-aria="hero.metaAria">
+            <li data-i18n="hero.metaVersion">Version 1.2</li>
+            <li data-i18n="hero.metaSize">1.68 MB</li>
+            <li data-i18n="hero.metaAndroid">Android 8+</li>
+            <li data-i18n="hero.metaNoAds">No ads</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-stage">
+            <figure class="phone hero-phone">
+              <img src="assets/screens/dark-01-home@2x.png" alt="" width="720" height="1600" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FACTS -->
+    <section class="facts" aria-label="Key highlights" data-i18n-aria="facts.aria">
+      <div class="container">
+        <dl class="facts-panel">
+          <div class="fact">
+            <dt>100%</dt>
+            <dd data-i18n="facts.offline">Works without an internet connection</dd>
+          </div>
+          <div class="fact">
+            <dt>0</dt>
+            <dd data-i18n="facts.accounts">Accounts, logins, or sync</dd>
+          </div>
+          <div class="fact">
+            <dt>16</dt>
+            <dd data-i18n="facts.icons">Built-in illustrated category icons</dd>
+          </div>
+          <div class="fact">
+            <dt>PDF</dt>
+            <dd data-i18n="facts.reports">Monthly reports ready to export</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- FITUR -->
+    <section class="section" id="fitur">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="features.eyebrow">Features</p>
+          <h2 data-i18n="features.title">Everything you need to manage your money.</h2>
+          <p class="section-lead" data-i18n="features.lead">From tracking your morning coffee to exporting a monthly report. No feature holds your data hostage behind a subscription.</p>
+        </header>
+
+        <div class="feature-grid">
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M8.5 7h7"/><path d="M8.5 11.5h2.5m2.5 0h2"/><path d="M8.5 16h2.5m2.5 0h2"/></svg>
+            </span>
+            <span class="feature-num">01</span>
+            <h3 data-i18n="f1.title">Log it in seconds</h3>
+            <p data-i18n="f1.desc">Choose expense or income, type the amount or use the built-in calculator, pick an illustrated category, wallet, and date. Done.</p>
+            <ul class="tag-row">
+              <li data-i18n="f1.tag1">Calculator + − × ÷</li>
+              <li data-i18n="f1.tag2">Illustrated categories</li>
+            </ul>
+          </article>
+
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
+            </span>
+            <span class="feature-num">02</span>
+            <h3 data-i18n="f2.title">Cash flow that is easy to read</h3>
+            <p data-i18n="f2.desc">See income vs expenses in a 6-month, 7-day, or today's chart. Budget summaries and recent transactions are always on the home screen.</p>
+            <ul class="tag-row">
+              <li data-i18n="f2.tag1">6-month chart</li>
+              <li data-i18n="f2.tag2">Daily summary</li>
+            </ul>
+          </article>
+
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span class="feature-num">03</span>
+            <h3 data-i18n="f3.title">Budgets that speak up</h3>
+            <p data-i18n="f3.desc">Set a limit per category and track its status: Safe, Approaching limit, or Over limit — always with a text label, not colour alone.</p>
+            <ul class="tag-row">
+              <li data-i18n="f3.tag1">Per category</li>
+              <li data-i18n="f3.tag2">Clear status</li>
+            </ul>
+          </article>
+
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h5"/><path d="M9 13h6M9 17h6"/></svg>
+            </span>
+            <span class="feature-num">04</span>
+            <h3 data-i18n="f4.title">Monthly reports, ready to use</h3>
+            <p data-i18n="f4.desc">Income, expenses, net cash flow, and spending by category. Export as PDF or share straight from your phone.</p>
+            <ul class="tag-row">
+              <li data-i18n="f4.tag1">PDF export</li>
+              <li data-i18n="f4.tag2">Percentages always total 100%</li>
+            </ul>
+          </article>
+
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg>
+            </span>
+            <span class="feature-num">05</span>
+            <h3 data-i18n="f5.title">Plan before you buy</h3>
+            <p data-i18n="f5.desc">Simulate an item's price and see an estimate of when it becomes affordable from the last 3 months of data. Also see 30-day potential savings and set aside what you can.</p>
+            <ul class="tag-row">
+              <li data-i18n="f5.tag1">Purchase simulation</li>
+              <li data-i18n="f5.tag2">Potential savings</li>
+            </ul>
+          </article>
+
+          <article class="card feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18"/><path d="M16 15h2"/></svg>
+            </span>
+            <span class="feature-num">06</span>
+            <h3 data-i18n="f6.title">Every wallet, one balance</h3>
+            <p data-i18n="f6.desc">Cash, bank, and e-wallets in one combined total. Transfers between wallets are recorded once and never distort income or expenses.</p>
+            <ul class="tag-row">
+              <li data-i18n="f6.tag1">Wallet transfers</li>
+              <li data-i18n="f6.tag2">Automatic balances</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAMPILAN / GALERI -->
+    <section class="section section-tight" id="tampilan">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="showcase.eyebrow">App screens</p>
+          <h2 data-i18n="showcase.title">Dark, light, or follow the system.</h2>
+          <p class="section-lead" data-i18n="showcase.lead">Every screen is designed to be scanned quickly. The app follows your system theme by default, and you can change it anytime in Settings.</p>
+        </header>
+
+        <div class="showcase reveal">
+          <div class="showcase-stage">
+            <div class="theme-switch" role="group" aria-label="Preview theme" data-i18n-aria="showcase.themeAria">
+              <button type="button" class="seg-btn is-active" data-theme="dark" aria-pressed="true" data-i18n="showcase.themeDark">Dark</button>
+              <button type="button" class="seg-btn" data-theme="light" aria-pressed="false" data-i18n="showcase.themeLight">Light</button>
+            </div>
+            <figure class="phone showcase-phone">
+              <img id="showcase-img" src="assets/screens/dark-01-home@2x.png" alt="Home screen of Finance Journal: combined balance, income vs expense chart, budget summary, and recent transactions." width="720" height="1600" />
+            </figure>
+          </div>
+
+          <div class="showcase-info">
+            <div class="screen-chips" role="tablist" aria-label="Choose an app screen" data-i18n-aria="showcase.tabsAria">
+              <button type="button" role="tab" class="chip is-active" id="tab-home" aria-selected="true" aria-controls="showcase-panel" data-screen="01" data-slug="home" data-i18n="chip.home">Home</button>
+              <button type="button" role="tab" class="chip" id="tab-transaksi" aria-selected="false" aria-controls="showcase-panel" data-screen="02" data-slug="transaksi" data-i18n="chip.transactions">Transactions</button>
+              <button type="button" role="tab" class="chip" id="tab-tambah" aria-selected="false" aria-controls="showcase-panel" data-screen="06" data-slug="tambah-transaksi" data-i18n="chip.add">Add transaction</button>
+              <button type="button" role="tab" class="chip" id="tab-harian" aria-selected="false" aria-controls="showcase-panel" data-screen="03" data-slug="harian" data-i18n="chip.daily">Daily</button>
+              <button type="button" role="tab" class="chip" id="tab-anggaran" aria-selected="false" aria-controls="showcase-panel" data-screen="08" data-slug="anggaran" data-i18n="chip.budgets">Budgets</button>
+              <button type="button" role="tab" class="chip" id="tab-rencana" aria-selected="false" aria-controls="showcase-panel" data-screen="04" data-slug="rencana" data-i18n="chip.plans">Plans</button>
+              <button type="button" role="tab" class="chip" id="tab-dompet" aria-selected="false" aria-controls="showcase-panel" data-screen="05" data-slug="dompet" data-i18n="chip.wallets">Wallets</button>
+              <button type="button" role="tab" class="chip" id="tab-transfer" aria-selected="false" aria-controls="showcase-panel" data-screen="12" data-slug="transfer" data-i18n="chip.transfer">Transfer</button>
+              <button type="button" role="tab" class="chip" id="tab-kalkulator" aria-selected="false" aria-controls="showcase-panel" data-screen="07" data-slug="kalkulator" data-i18n="chip.calculator">Calculator</button>
+              <button type="button" role="tab" class="chip" id="tab-kategori" aria-selected="false" aria-controls="showcase-panel" data-screen="13" data-slug="kelola-kategori" data-i18n="chip.categories">Categories</button>
+              <button type="button" role="tab" class="chip" id="tab-laporan" aria-selected="false" aria-controls="showcase-panel" data-screen="09" data-slug="laporan" data-i18n="chip.reports">Reports</button>
+              <button type="button" role="tab" class="chip" id="tab-pengaturan" aria-selected="false" aria-controls="showcase-panel" data-screen="17" data-slug="pengaturan" data-i18n="chip.settings">Settings</button>
+            </div>
+
+            <div class="showcase-panel" id="showcase-panel" role="tabpanel" aria-labelledby="tab-home" aria-live="polite">
+              <p class="showcase-index"><span id="showcase-num">01</span> / 12 · <span id="showcase-kicker">Main screen</span></p>
+              <h3 id="showcase-title">Home</h3>
+              <p id="showcase-desc">Combined balance, 6-month cash flow, budget summary, and recent transactions on one screen.</p>
+              <div class="showcase-nav">
+                <button type="button" class="icon-btn" id="screen-prev" aria-label="Previous screen" data-i18n-aria="showcase.prev">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <button type="button" class="icon-btn" id="screen-next" aria-label="Next screen" data-i18n-aria="showcase.next">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVASI -->
+    <section class="section" id="privasi">
+      <div class="container">
+        <div class="privacy-panel reveal">
+          <div class="privacy-copy">
+            <p class="eyebrow eyebrow-dark" data-i18n="privacy.eyebrow">Privacy from the first line</p>
+            <h2 data-i18n="privacy.title">Your money is not our data.</h2>
+            <p class="privacy-lead" data-i18n="privacy.lead">Finance Journal does not request the INTERNET permission. No accounts, servers, cloud, or sync. Every record stays on your device and opens anytime — even on a plane.</p>
+            <ul class="check-list">
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+                <span data-i18n="privacy.check1">No INTERNET permission in the manifest</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+                <span data-i18n="privacy.check2">No login, PIN, or biometrics</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+                <span data-i18n="privacy.check3">No ads and no tracking</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+                <span data-i18n="privacy.check4">PDF reports are generated on-device</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="privacy-card" aria-label="Privacy summary" data-i18n-aria="privacy.cardAria">
+            <p class="privacy-card-label" data-i18n="privacy.cardLabel">Data sent to the server</p>
+            <p class="privacy-card-big">0<span data-i18n="privacy.unit">byte</span></p>
+            <ul class="privacy-rows">
+              <li><span data-i18n="privacy.row1Label">Internet connection</span><strong data-i18n="privacy.row1Value">Not permitted</strong></li>
+              <li><span data-i18n="privacy.row2Label">Storage</span><strong data-i18n="privacy.row2Value">Local on device</strong></li>
+              <li><span data-i18n="privacy.row3Label">User account</span><strong data-i18n="privacy.row3Value">None</strong></li>
+              <li><span data-i18n="privacy.row4Label">Ads / trackers</span><strong data-i18n="privacy.row4Value">None</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNDUH -->
+    <section class="section section-tight" id="unduh">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div class="cta-copy">
+            <p class="eyebrow eyebrow-dark" data-i18n="cta.eyebrow">Download</p>
+            <h2 data-i18n="cta.title">Start tracking today.</h2>
+            <p class="cta-lead" data-i18n="cta.lead">APK release 1.2 for Android 8 and up. Free, no sign-up, ready to use.</p>
+            <div class="cta-actions">
+              <a class="btn btn-download btn-lg" href="assets/downloads/finance-journal-1.2.apk" download>
+                <svg class="ico-android" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6 18c0 .55.45 1 1 1h1v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h2v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h1c.55 0 1-.45 1-1V8H6v10zM3.5 8C2.67 8 2 8.67 2 9.5v7c0 .83.67 1.5 1.5 1.5S5 17.33 5 16.5v-7C5 8.67 4.33 8 3.5 8zm17 0c-.83 0-1.5.67-1.5 1.5v7c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-7c0-.83-.67-1.5-1.5-1.5zm-4.97-5.84l1.3-1.3c.2-.2.2-.51 0-.71-.2-.2-.51-.2-.71 0l-1.48 1.48A5.84 5.84 0 0 0 12 1c-.96 0-1.86.23-2.66.63L7.85.15c-.2-.2-.51-.2-.71 0-.2.2-.2.51 0 .71l1.31 1.31A5.983 5.983 0 0 0 6 7h12c0-2.21-1.2-4.13-2.97-5.16zM10 5H9V4h1v1zm5 0h-1V4h1v1z"/></svg>
+                <span data-i18n="download.cta">Download APK · 1.68 MB</span>
+              </a>
+              <span class="cta-file">finance-journal-1.2.apk · versionCode 12</span>
+            </div>
+          </div>
+
+          <ol class="steps">
+            <li>
+              <span class="step-num">1</span>
+              <div>
+                <h3 data-i18n="cta.step1Title">Download the APK</h3>
+                <p data-i18n="cta.step1Desc">Save the file to your Android device.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <div>
+                <h3 data-i18n="cta.step2Title">Install the app</h3>
+                <p data-i18n="cta.step2Desc">Open the file, then allow installs from this source if asked.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <div>
+                <h3 data-i18n="cta.step3Title">Create your first wallet</h3>
+                <p data-i18n="cta.step3Desc">Enter a starting balance (optional), then start tracking. Done.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <p class="update-note reveal" data-i18n-html="cta.note"><strong>Upgrading from an older version:</strong> releases have been signed with the same key since v0.6, so updates install over the old version without losing data.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-grid">
+        <header class="section-head section-head-left reveal">
+          <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
+          <h2 data-i18n="faq.title">Frequently asked questions.</h2>
+          <p class="section-lead" data-i18n="faq.lead">Still curious? Every explanation lives inside the app, and the last crash report can be opened from Settings.</p>
+        </header>
+
+        <div class="faq-list reveal">
+          <details open>
+            <summary><span data-i18n="faq.q1">Is Finance Journal free?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a1">Yes. Download and use every feature for free, with no account and no ads.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq.q2">Does it need an internet connection?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a2">No. The app does not request the INTERNET permission at all. Every feature, including PDF reports, works offline.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq.q3">Where is my data stored?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a3">On your device. There are no servers, cloud, or sync. Your data is kept when the app is updated.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq.q4">Will I lose my data if I uninstall the app?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a4">Yes. Because data is stored only locally on the device, uninstalling the app also deletes it. Export PDF reports regularly if you need an archive.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq.q5">Which Android versions are supported?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a5">Android 8.0 (Oreo) and up. The APK is about 1.68 MB.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq.q6">Can I install it over an older version?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a6">Yes, as long as it comes from the same source. Releases have been signed with the same key since v0.6, so your existing data stays safe.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="faq.q7">Is there an iPhone version?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+            <p data-i18n="faq.a7">Finance Journal is currently available for Android only.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#atas" aria-label="Finance Journal — back to top" data-i18n-aria="footer.topAria">
+          <img src="assets/logo-launcher.svg" alt="" width="36" height="36" />
+          <span data-i18n="nav.brand">Finance Journal</span>
+        </a>
+        <p data-i18n="footer.tagline">Daily tracking. 100% offline.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation" data-i18n-aria="footer.navAria">
+        <a href="#fitur" data-i18n="nav.features">Features</a>
+        <a href="#tampilan" data-i18n="nav.showcase">Showcase</a>
+        <a href="#privasi" data-i18n="nav.privacy">Privacy</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#unduh" data-i18n="footer.download">Download</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p data-i18n="footer.version">© 2026 Finance Journal · Version 1.2</p>
+      <p data-i18n-html="footer.made">Made by Apey · <a href="https://paintclub.netlify.app" target="_blank" rel="noopener noreferrer">paintclub.netlify.app</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
