@@ -12,6 +12,7 @@
 }
 
 :root {
+  color-scheme: dark;
   /* Colors */
   --bg: #171721;
   --text: #ededf3;
